@@ -15,7 +15,7 @@ Using [lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
 {
-  "krlmrr/neosync.nvim",
+  "VheissuLabs/neoSync",
   config = function()
     require("neosync").setup()
   end,
